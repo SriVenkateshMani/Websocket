@@ -4,8 +4,9 @@ A hands-on project to explore real-time, bidirectional communication using WebSo
 
 ## Tech Stack
 
-- Node.js
 - TypeScript
+- Node.js
+- React
 - WebSocket (`ws`)
 
 ## Learning Objectives
